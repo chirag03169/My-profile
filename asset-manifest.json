@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/chirag03169/My-profile/static/css/main.a1ab1847.css",
+    "main.js": "/chirag03169/My-profile/static/js/main.b1d356aa.js",
+    "static/js/284.0e6c70df.chunk.js": "/chirag03169/My-profile/static/js/284.0e6c70df.chunk.js",
+    "static/js/443.b980f77a.chunk.js": "/chirag03169/My-profile/static/js/443.b980f77a.chunk.js",
+    "static/js/699.23aa6606.chunk.js": "/chirag03169/My-profile/static/js/699.23aa6606.chunk.js",
+    "static/js/850.51b62e35.chunk.js": "/chirag03169/My-profile/static/js/850.51b62e35.chunk.js",
+    "static/js/57.871c6d09.chunk.js": "/chirag03169/My-profile/static/js/57.871c6d09.chunk.js",
+    "index.html": "/chirag03169/My-profile/index.html",
+    "main.a1ab1847.css.map": "/chirag03169/My-profile/static/css/main.a1ab1847.css.map",
+    "main.b1d356aa.js.map": "/chirag03169/My-profile/static/js/main.b1d356aa.js.map",
+    "284.0e6c70df.chunk.js.map": "/chirag03169/My-profile/static/js/284.0e6c70df.chunk.js.map",
+    "443.b980f77a.chunk.js.map": "/chirag03169/My-profile/static/js/443.b980f77a.chunk.js.map",
+    "699.23aa6606.chunk.js.map": "/chirag03169/My-profile/static/js/699.23aa6606.chunk.js.map",
+    "850.51b62e35.chunk.js.map": "/chirag03169/My-profile/static/js/850.51b62e35.chunk.js.map",
+    "57.871c6d09.chunk.js.map": "/chirag03169/My-profile/static/js/57.871c6d09.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a1ab1847.css",
+    "static/js/main.b1d356aa.js"
+  ]
+}
